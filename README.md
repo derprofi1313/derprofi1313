@@ -116,7 +116,7 @@ repository-owned renderer — no profile-view counter and no third-party stats
 card.</sub>
 
 <!-- profile-data:start -->
-**Current public snapshot:** 14 owned non-fork repositories · 8 stars · 101 contributions in the rolling 12 months. Generated 2026-12-14 from public GitHub data.
+**Current public snapshot:** 14 owned non-fork repositories · 8 stars · 101 contributions in the rolling 12 months. Generated 2026-12-21 from public GitHub data.
 <!-- profile-data:end -->
 
 ## ▰ Contribution signal
